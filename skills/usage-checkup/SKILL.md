@@ -22,7 +22,7 @@ Start with the recommendation rows that have the largest share. If a row names a
 | :- | :- |
 | Long context | `/clear` between unrelated tasks; `/compact <what to keep>` to stay on one task |
 | Cache misses | Start fresh instead of returning to a big old chat after a long break. Change models at the start of a chat, not midway |
-| Large CLAUDE.md | `/lean-setup <path in the row>`, run from that project's folder |
+| Large CLAUDE.md | Trim the file the row names, keeping only what every session needs (`/doctor` can help) |
 | High effort | `/effort medium`. A typed level becomes the saved default (except `max`), so never suggest a level above what they normally use |
 | Subagents | Keep quick or back-and-forth work in the main chat; ask for Haiku on simple subagent jobs |
 | A skill, MCP server or plugin | It was used, not idle. Turn it off in `/skills`, `/mcp` or `/plugin` only if they can do without it. `/skills` can't switch off plugin skills (use `/plugin`) |
